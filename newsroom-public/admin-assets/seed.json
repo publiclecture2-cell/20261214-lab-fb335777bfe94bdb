@@ -1,0 +1,209 @@
+[
+  {
+    "background": "backgrounds/card-1.png",
+    "boxes": [
+      {
+        "label": "매체 이름",
+        "text": "WHO READS THE NEWS",
+        "x": 78,
+        "y": 86,
+        "w": 924,
+        "size": 35,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "제목",
+        "text": "광화문 겨울축제\n골목까지 온기 이어질까",
+        "x": 69,
+        "y": 262,
+        "w": 924,
+        "size": 84,
+        "color": "#ffffff",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "본문",
+        "text": "서울시, 겨울축제와 골목가게를 잇다",
+        "x": 78,
+        "y": 509,
+        "w": 924,
+        "size": 44,
+        "color": "#ffffff",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "label": "삽화 표시",
+        "text": "AI 삽화",
+        "x": 78,
+        "y": 1810,
+        "w": 924,
+        "size": 30,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "backgrounds/card-2.png",
+    "boxes": [
+      {
+        "label": "매체 이름",
+        "text": "WHO READS THE NEWS",
+        "x": 78,
+        "y": 86,
+        "w": 924,
+        "size": 35,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "제목",
+        "text": "서울시, 축제에서 골목으로\n도보 코스 검토",
+        "x": 98,
+        "y": 245,
+        "w": 924,
+        "size": 79,
+        "color": "#fff3d4",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "본문",
+        "text": "광화문·청계천·서울광장의 겨울축제를\n주변 골목상권과 잇는 구상입니다.\n경유지와 운영 시작일은 공개되지 않았습니다.",
+        "x": 78,
+        "y": 520,
+        "w": 924,
+        "size": 44,
+        "color": "#ffffff",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "label": "삽화 표시",
+        "text": "AI 삽화",
+        "x": 78,
+        "y": 1810,
+        "w": 924,
+        "size": 30,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "backgrounds/card-3.png",
+    "boxes": [
+      {
+        "label": "매체 이름",
+        "text": "WHO READS THE NEWS",
+        "x": 78,
+        "y": 86,
+        "w": 924,
+        "size": 35,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "제목",
+        "text": "광화문 마켓\n매출 10억 원 이상",
+        "x": 78,
+        "y": 220,
+        "w": 924,
+        "size": 88,
+        "color": "#ffffff",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "본문",
+        "text": "2025년 12월 12~31일, 20일간\n방문객은 357만 명이었습니다.\n매출은 행사장 판매 부스 집계입니다.",
+        "x": 78,
+        "y": 520,
+        "w": 924,
+        "size": 44,
+        "color": "#ffffff",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "label": "삽화 표시",
+        "text": "AI 삽화",
+        "x": 78,
+        "y": 1810,
+        "w": 924,
+        "size": 30,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "background": "backgrounds/card-4.png",
+    "boxes": [
+      {
+        "label": "매체 이름",
+        "text": "WHO READS THE NEWS",
+        "x": 78,
+        "y": 86,
+        "w": 924,
+        "size": 35,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "제목",
+        "text": "스탬프 3개 이상\n골목가게 바우처",
+        "x": 78,
+        "y": 220,
+        "w": 924,
+        "size": 88,
+        "color": "#ffffff",
+        "weight": 900,
+        "align": "left"
+      },
+      {
+        "label": "본문",
+        "text": "행사장 QR코드로 방문을 인증하고\n스탬프를 모으면 연계 매장에서\n쓸 수 있는 바우처를 받습니다.",
+        "x": 78,
+        "y": 520,
+        "w": 924,
+        "size": 44,
+        "color": "#ffffff",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "label": "기사 제목과 주소",
+        "text": "기사 | 광화문 겨울축제 인파, 골목가게 손님 될까…서울시 도보 코스 검토\nhttps://whoreadsthenews.gltr-ous.us/articles/222171932b0f3d08bb00d0d80f6da5ac2d31b65f003b80756357cd6f1f6748a8/index.html",
+        "x": 78,
+        "y": 1550,
+        "w": 924,
+        "size": 29,
+        "color": "#ffffff",
+        "weight": 700,
+        "align": "left"
+      },
+      {
+        "label": "삽화 표시",
+        "text": "AI 삽화",
+        "x": 78,
+        "y": 1810,
+        "w": 924,
+        "size": 30,
+        "color": "#ffe0a2",
+        "weight": 900,
+        "align": "left"
+      }
+    ]
+  }
+]

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울광장 스케이트장 18일 개장 예정…1천 원으로 타고 금·토엔 자정 넘어까지</title><style>
+@import url("https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css");
+
+:root {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #201d1c;
+  --muted: #625a57;
+  --accent: #b33a32;
+  --soft: #fbf0eb;
+  --line: #ded7d3;
+  color-scheme: light;
+  --editorial: "Nanum Myeongjo", "Batang", serif;
+  font: 16px/1.6 var(--editorial);
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+.newsroom-home { width: 100%; }
+.newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+  width: min(1260px, calc(100% - 72px));
+  margin-inline: auto;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.masthead {
+  display: block;
+  margin-top: 24px;
+  border-top: 5px solid var(--ink);
+}
+.masthead h1 {
+  margin: 22px 0 17px;
+  font: 800 clamp(2rem, 6.2vw, 5.7rem)/1.06 var(--editorial);
+  letter-spacing: -.07em;
+}
+.masthead h1 a { color: var(--accent); text-decoration: none; }
+.masthead h1 span {
+  display: inline-block;
+  margin-left: .5em;
+  color: var(--ink);
+  font-size: .24em;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
+}
+.masthead nav a { padding: 12px 0; color: var(--ink); font-size: .96rem; font-weight: 700; text-decoration: none; }
+.masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { margin-top: 32px; }
+h2 { font-size: 1.25rem; margin-bottom: 10px; }
+h3 { font-size: 1rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h2 span, small, time, footer, dt { color: var(--muted); font-size: .85rem; }
+h2 span { margin-left: 6px; font-weight: 500; }
+#planning { margin-top: 30px; }
+#planning > h2 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; }
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr);
+  gap: clamp(20px, 3.3vw, 46px);
+}
+.featured-story { padding: 0; min-width: 0; }
+.featured-story > a { display: block; color: var(--ink); text-decoration: none; }
+.featured-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-copy { padding: 10px 0 clamp(18px, 3vw, 35px); }
+.featured-copy small { display: block; color: var(--accent); margin-bottom: 7px; }
+.featured-copy h3 {
+  font: 700 clamp(1.75rem, 4.5vw, 3.9rem)/1.17 var(--editorial);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.featured-story a:hover h3 { color: var(--accent); }
+.latest-stories { display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--line); padding-left: clamp(18px, 2.5vw, 32px); }
+.latest-stories header { align-items: center; padding: 10px 0; }
+.latest-stories h3 { font-size: 1.05rem; color: var(--accent); }
+.slide-controls { display: flex; gap: 5px; }
+.slide-controls button {
+  width: 36px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.slide-controls button:hover { background: var(--soft); }
+#latest-slides { flex: 1; display: grid; }
+.latest-page {
+  display: grid;
+  grid-auto-rows: minmax(min-content, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.latest-page[hidden] { display: none; }
+.latest-stories li { display: grid; align-content: center; gap: 6px; padding: 16px 9px 16px 0; border-bottom: 1px solid var(--line); }
+.latest-stories li:last-child { border-bottom: 0; }
+.latest-stories a { color: var(--ink); font-size: clamp(1.1rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.42; word-break: keep-all; overflow-wrap: anywhere; }
+.latest-stories a:hover { color: var(--accent); }
+
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.sources, .new { border-top: 2px solid var(--ink); background: var(--surface); }
+.new { padding: 12px 0; }
+.new h2, .groups h2 { color: var(--accent); }
+.collapsible { margin-top: 32px; }
+.collapsible > summary { display: flex; align-items: center; gap: 10px; list-style: none; }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "▸"; color: var(--accent); font-size: 1rem; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary h2 { margin: 0; }
+.source-group > summary { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+article { padding: 14px 18px; }
+article + article { border-top: 1px solid var(--line); }
+article p { margin-top: 7px; }
+.new header > a, summary { font-size: .87rem; }
+.entry { margin-top: 5px; overflow-wrap: anywhere; }
+time, #drafts small { display: block; }
+.ready, .pending { font-size: .78rem; white-space: nowrap; }
+.ready { color: #37634b; }
+.pending { color: #875118; }
+details { margin-top: 8px; }
+summary { cursor: pointer; }
+footer { border-top: 1px solid var(--ink); margin-top: 32px; padding: 18px 0 34px; }
+footer dl { display: flex; flex-wrap: wrap; gap: 8px 32px; font-variant-numeric: tabular-nums; }
+footer dd { color: var(--ink); font-weight: 650; }
+footer p { margin-top: 8px; }
+
+.draft { max-width: 730px; margin-top: 24px; border-top: 5px solid var(--ink); padding: 22px 0 36px; }
+.story-home { font-weight: 700; }
+.draft h1 {
+  margin: .5em 0;
+  font: 700 clamp(1.9rem, 4vw, 3.25rem)/1.15 var(--editorial);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.draft p { margin: 1em 0; }
+#drafts form { margin-top: 8px; }
+#drafts button, .planning-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--accent);
+  background: var(--paper);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#drafts button:hover, .planning-link:hover { background: var(--soft); }
+#planning-records:not(:empty) { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+#planning-records a { margin-right: 8px; }
+.feature { font-size: clamp(1rem, 2.2vw, 1.12rem); line-height: 1.85; }
+.feature .lead { font-size: 1.12em; font-weight: 700; }
+.feature section { border-top: 1px solid var(--line); padding-top: 15px; }
+.feature h2 { color: var(--accent); }
+.feature figure { margin: 26px 0; }
+.feature img { display: block; width: 100%; height: auto; }
+.feature figcaption, .feature .references { color: var(--muted); font-size: .85rem; }
+.connection-help { margin: 12px 0; padding: 10px 12px; background: var(--soft); font-size: .9rem; }
+.connection-help h4 { margin: 0; }
+.connection-help ol { margin: 5px 0; padding-left: 1.4em; }
+
+@media (max-width: 690px) {
+  main { width: calc(100% - 32px); }
+  .newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+    width: calc(100% - 32px);
+  }
+  .masthead { margin-top: 12px; }
+  .masthead h1 { margin: 15px 0 12px; }
+  .masthead h1 span { font-size: .43em; }
+  .masthead nav a { font-size: .86rem; padding: 8px 0; }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); }
+  .latest-stories { border-left: 0; border-top: 1px solid var(--ink); padding-left: 0; }
+  .groups { grid-template-columns: 1fr; gap: 0; }
+}
+</style><link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="../../icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WHO READS THE NEWS">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body><main class="draft feature"><a class="story-home" href="../../index.html#planning">WHO READS THE NEWS · 기획기사</a><p><small>연습용 기획기사</small></p>
+<h1>서울광장 스케이트장 18일 개장 예정…1천 원으로 타고 금·토엔 자정 넘어까지</h1><p class="lead">서울광장 스케이트장이 2026년 12월 18일부터 2027년 2월 9일까지 54일간 운영될 예정이다. 한 시간 이용료는 1천 원이고, 금·토요일에는 이튿날 0시 30분까지 문을 연다. 12월 14일 현재 운영 사이트에는 회차와 발권 방식이 공개됐다. 서울시는 야간 관광과 주변 상권 활성화를 기대한다. 개장 뒤에는 늦은 회차에 실제로 얼마나 많은 사람이 타는지, 광장을 함께 쓰는 다른 행사에는 어떤 영향이 있는지가 관건이다.</p>
+<section><h2>개장식부터 제야 행사까지, 공개된 올겨울 일정</h2><p>서울시의 11월 29일 보도자료와 서울광장 운영 공지, 스케이트장 운영 사이트의 개장일과 종료일이 일치한다. 개장일과 종료일을 모두 포함하면 54일이다. 운영 사이트는 성탄 전야와 송년 제야에는 마지막 회차를 이튿날 오전 1시까지 연장한다고 안내한다.</p><p>12월 14일자 서울시 보도자료는 제공된 발췌본으로 대조했다. 원문 링크는 웹에서 열리지 않았다. 같은 서울시 발표를 인용한 연합뉴스 보도에도 김연경 서울시 명예시장이 참여하는 개장식, 20일 세계 빙상 행사, 성탄절 눈송이 모양 거품 연출, 보신각과 함께하는 제야 카운트다운이 예정돼 있다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472085" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?bbsNo=158&amp;nttNo=471245" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://plaza.seoul.go.kr/archives/18954?listPage=1" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://seoulskate.kr/?redirect=no" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://www.yna.co.kr/amp/view/AKR20261214039900004" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>지난겨울 금요일엔 밤 9시 30분, 올겨울엔 이튿날 0시 30분</h2><p>지난 시즌은 2025년 12월 19일부터 2026년 2월 8일까지 운영됐다. 당시 공지상 금요일 일반 운영은 오후 9시 30분에 끝났다. 올겨울에는 금요일 마감이 세 시간 늦어진다. 달력상 운영 기간은 지난 시즌 52일에서 이번 시즌 54일로 이틀 길어졌다. 이번 시즌에 실제로 열린 회차는 폐장 뒤 운영 기록으로 확인할 수 있다.</p><p>서울시가 시의회에 제출한 관광 연차보고서는 지난 시즌 실적을 ‘방문인원’으로 집계했다. 그 전 시즌 폐장 보도자료의 표기는 ‘이용객’이다. 두 자료만으로는 빙판에 들어간 사람과 주변 행사 방문자를 같은 기준으로 셌는지 확인하기 어려워 방문 규모의 증감률은 기사에 싣지 않았다.</p><p class="references"><a href="https://plaza.seoul.go.kr/archives/17998" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071543.pdf?time=20260616143552#page=27" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://seoulskate.kr/PublicSkatingGuide" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071544.pdf?time=20260616143608#page=26" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://culture.seoul.go.kr/culture/cmmn/file/fileDown.do?atchFileId=9370287efb29410b8ef21637b9549b7d&amp;bbsId=&amp;fileSn=2&amp;menuNo=200051#page=1" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>가족 나들이는 신발 크기부터, 현장 방문은 발권부터</h2><p>서울시와 운영사 안내에 따르면 1천 원에 한 시간 동안 스케이트를 탈 수 있고 스케이트화와 헬멧 대여가 포함된다. 회차당 정원은 메인 링크와 어린이 링크를 합쳐 600명이다. 온라인 예약과 현장 판매에 각각 300명씩 배정한다. 개장식 입장권은 무료로 당일 현장에서만 발권한다.</p><p>어린이를 동반한 가족에게는 출생연도와 발 크기가 함께 걸린다. 서울시는 2020년생과 그 이전 출생자가 이용할 수 있다고 안내한다. 대여 스케이트화는 180㎜부터다. 주말에 현장표를 구할 수 있는지, 어린이 링크에 대기가 얼마나 생기는지는 개장 뒤 확인할 대목이다.</p><p class="references"><a href="https://mediahub.seoul.go.kr/uploads/news/archives/m_2020215.html" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://seoulskate.kr/PublicSkatingGuide" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://seoulskate.kr/Tickets" target="_blank" rel="noopener noreferrer">근거 3</a></p></section><section><h2>서울시는 야간 상권에 기대, 시의회에선 광장 일정도 쟁점</h2><p>서울시는 야간 운영과 문화행사를 통해 겨울 관광 수요를 늘리고 주변 상권에 활력을 더한다는 구상이다. 상인 입장에서 효과를 확인하려면 늦은 회차의 입장객이 주변 점포를 실제로 이용했는지 살펴야 한다. 같은 날 도심에서 열린 다른 겨울 행사도 유동인구와 매출에 영향을 줄 수 있다.</p><p>시의회에서는 스케이트장 운영 기간을 1~2주 늘리는 방안을 검토해 달라는 건의가 나왔다. 서울시는 시설 설치와 철거에 시간이 걸리고 독서 행사와 직거래장터도 같은 광장을 쓴다며, 기후와 광장 사용 일정을 고려해 재검토하겠다고 답했다. 이번 시즌 광장 공지에는 준비와 철거를 포함해 2026년 11월 9일부터 2027년 3월 7일까지 다른 행사의 광장 사용이 제한된다고 적혀 있다.</p><p>운영사 지침상 미세먼지 비상저감조치나 초미세먼지 경보가 발령되면 이후 회차가 중단될 수 있다. 초미세먼지 주의보 때는 이용 자제를 권고하고 이용을 중단한 시민에게 환불한다. 야간 연장이나 시즌 연장을 평가하려면 예정된 운영 시간에 더해 실제 운영 회차와 중단 사유, 현장 통보 시점까지 확인해야 한다.</p><p class="references"><a href="https://mediahub.seoul.go.kr/uploads/news/archives/m_2020215.html" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071543.pdf?time=20260616143552#page=27" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://plaza.seoul.go.kr/archives/18954?listPage=1" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://seoulskate.kr/AirQualityOperatingGuidelines" target="_blank" rel="noopener noreferrer">근거 4</a></p></section>
+<p><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472085" target="_blank" rel="noopener noreferrer">출발 자료 원문</a></p>
+<h2>더 확인할 질문</h2><ol><li>운영사는 개장 후 회차별 발권과 실제 입장, 현장 대기시간을 공개할 수 있나? 어린이 링크와 일반 링크의 수요는 어떻게 다른가?</li><li>서울시는 초미세먼지나 기상 악화로 회차가 중단될 때 현장 구매자와 온라인 예약자에게 각각 언제, 어떤 방식으로 알리고 환불하나?</li><li>서울시의 시즌별 집계에서 빙판 입장객, 부대행사 방문객, 재방문은 각각 어떻게 처리되나?</li><li>심야 회차가 열린 날 주변 점포의 영업시간과 매출은 어떻게 달라졌나? 인근 겨울 축제의 영향은 어떻게 구분할 수 있나?</li><li>운영 기간을 더 늘릴 경우 설치·철거와 다른 광장 행사 일정은 어떻게 조정할 수 있으며, 추가 운영비는 얼마인가?</li></ol>
+<p class="references">재사용 조건을 확인한 사진을 확보하지 못했습니다. 시즌별 방문인원과 이용객의 집계 범위가 일치하는지 확인되지 않았고 이번 시즌 실적은 개장 전이어서 추세 그래프를 생략했다.</p>
+</main></body></html>

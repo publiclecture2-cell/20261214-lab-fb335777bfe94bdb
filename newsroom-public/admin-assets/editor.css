@@ -1,0 +1,24 @@
+:root { font: 16px/1.5 system-ui,sans-serif; color: #142b3d; background: #f4f1eb; }
+* { box-sizing: border-box; }
+body { max-width: 1080px; margin: auto; padding: 16px; }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border-bottom: 1px solid #aebabc; margin-bottom: 16px; }
+header a { color: #142b3d; font-weight: 750; }
+h1 { font-size: 1.35rem; flex: 1; }
+main { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 24px; }
+.preview, aside { min-width: 0; }
+canvas { display: block; width: 100%; max-width: 530px; aspect-ratio: 4 / 5; margin: auto; background: #10243a; touch-action: none; }
+nav, .row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; align-items: end; }
+nav { justify-content: center; }
+aside { padding: 13px; background: #fff; border: 1px solid #d1d9d8; align-self: start; }
+label { display: grid; gap: 3px; margin-top: 8px; }
+input, button, select, textarea, .upload { font: inherit; min-width: 0; padding: 6px 9px; border: 1px solid #aebabc; border-radius: 4px; background: #fff; color: #142b3d; }
+input[type=color] { width: 66px; min-height: 37px; }
+input[type=number] { width: 82px; }
+button, .upload { cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button.primary, button[aria-current=true] { background: #173951; color: white; }
+.upload input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.upload:focus-within { outline: 2px solid #173951; }
+.hint { font-size: .87rem; color: #4f6069; }
+#status { min-height: 1.5em; }
+@media(max-width:700px) { main { grid-template-columns: minmax(0, 1fr); } canvas { max-width: min(100%, 56dvh); } }

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WHO READS THE NEWS 뉴스룸</title><style>
+@import url("https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css");
+
+:root {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #201d1c;
+  --muted: #625a57;
+  --accent: #b33a32;
+  --soft: #fbf0eb;
+  --line: #ded7d3;
+  color-scheme: light;
+  --editorial: "Nanum Myeongjo", "Batang", serif;
+  font: 16px/1.6 var(--editorial);
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+.newsroom-home { width: 100%; }
+.newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+  width: min(1260px, calc(100% - 72px));
+  margin-inline: auto;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.masthead {
+  display: block;
+  margin-top: 24px;
+  border-top: 5px solid var(--ink);
+}
+.masthead h1 {
+  margin: 22px 0 17px;
+  font: 800 clamp(2rem, 6.2vw, 5.7rem)/1.06 var(--editorial);
+  letter-spacing: -.07em;
+}
+.masthead h1 a { color: var(--accent); text-decoration: none; }
+.masthead h1 span {
+  display: inline-block;
+  margin-left: .5em;
+  color: var(--ink);
+  font-size: .24em;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
+}
+.masthead nav a { padding: 12px 0; color: var(--ink); font-size: .96rem; font-weight: 700; text-decoration: none; }
+.masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { margin-top: 32px; }
+h2 { font-size: 1.25rem; margin-bottom: 10px; }
+h3 { font-size: 1rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h2 span, small, time, footer, dt { color: var(--muted); font-size: .85rem; }
+h2 span { margin-left: 6px; font-weight: 500; }
+#planning { margin-top: 30px; }
+#planning > h2 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; }
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr);
+  gap: clamp(20px, 3.3vw, 46px);
+}
+.featured-story { padding: 0; min-width: 0; }
+.featured-story > a { display: block; color: var(--ink); text-decoration: none; }
+.featured-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-copy { padding: 10px 0 clamp(18px, 3vw, 35px); }
+.featured-copy small { display: block; color: var(--accent); margin-bottom: 7px; }
+.featured-copy h3 {
+  font: 700 clamp(1.75rem, 4.5vw, 3.9rem)/1.17 var(--editorial);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.featured-story a:hover h3 { color: var(--accent); }
+.latest-stories { display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--line); padding-left: clamp(18px, 2.5vw, 32px); }
+.latest-stories header { align-items: center; padding: 10px 0; }
+.latest-stories h3 { font-size: 1.05rem; color: var(--accent); }
+.slide-controls { display: flex; gap: 5px; }
+.slide-controls button {
+  width: 36px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.slide-controls button:hover { background: var(--soft); }
+#latest-slides { flex: 1; display: grid; }
+.latest-page {
+  display: grid;
+  grid-auto-rows: minmax(min-content, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.latest-page[hidden] { display: none; }
+.latest-stories li { display: grid; align-content: center; gap: 6px; padding: 16px 9px 16px 0; border-bottom: 1px solid var(--line); }
+.latest-stories li:last-child { border-bottom: 0; }
+.latest-stories a { color: var(--ink); font-size: clamp(1.1rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.42; word-break: keep-all; overflow-wrap: anywhere; }
+.latest-stories a:hover { color: var(--accent); }
+
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.sources, .new { border-top: 2px solid var(--ink); background: var(--surface); }
+.new { padding: 12px 0; }
+.new h2, .groups h2 { color: var(--accent); }
+.collapsible { margin-top: 32px; }
+.collapsible > summary { display: flex; align-items: center; gap: 10px; list-style: none; }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "▸"; color: var(--accent); font-size: 1rem; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary h2 { margin: 0; }
+.source-group > summary { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+article { padding: 14px 18px; }
+article + article { border-top: 1px solid var(--line); }
+article p { margin-top: 7px; }
+.new header > a, summary { font-size: .87rem; }
+.entry { margin-top: 5px; overflow-wrap: anywhere; }
+time, #drafts small { display: block; }
+.ready, .pending { font-size: .78rem; white-space: nowrap; }
+.ready { color: #37634b; }
+.pending { color: #875118; }
+details { margin-top: 8px; }
+summary { cursor: pointer; }
+footer { border-top: 1px solid var(--ink); margin-top: 32px; padding: 18px 0 34px; }
+footer dl { display: flex; flex-wrap: wrap; gap: 8px 32px; font-variant-numeric: tabular-nums; }
+footer dd { color: var(--ink); font-weight: 650; }
+footer p { margin-top: 8px; }
+
+.draft { max-width: 730px; margin-top: 24px; border-top: 5px solid var(--ink); padding: 22px 0 36px; }
+.story-home { font-weight: 700; }
+.draft h1 {
+  margin: .5em 0;
+  font: 700 clamp(1.9rem, 4vw, 3.25rem)/1.15 var(--editorial);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.draft p { margin: 1em 0; }
+#drafts form { margin-top: 8px; }
+#drafts button, .planning-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--accent);
+  background: var(--paper);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#drafts button:hover, .planning-link:hover { background: var(--soft); }
+#planning-records:not(:empty) { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+#planning-records a { margin-right: 8px; }
+.feature { font-size: clamp(1rem, 2.2vw, 1.12rem); line-height: 1.85; }
+.feature .lead { font-size: 1.12em; font-weight: 700; }
+.feature section { border-top: 1px solid var(--line); padding-top: 15px; }
+.feature h2 { color: var(--accent); }
+.feature figure { margin: 26px 0; }
+.feature img { display: block; width: 100%; height: auto; }
+.feature figcaption, .feature .references { color: var(--muted); font-size: .85rem; }
+.connection-help { margin: 12px 0; padding: 10px 12px; background: var(--soft); font-size: .9rem; }
+.connection-help h4 { margin: 0; }
+.connection-help ol { margin: 5px 0; padding-left: 1.4em; }
+
+@media (max-width: 690px) {
+  main { width: calc(100% - 32px); }
+  .newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+    width: calc(100% - 32px);
+  }
+  .masthead { margin-top: 12px; }
+  .masthead h1 { margin: 15px 0 12px; }
+  .masthead h1 span { font-size: .43em; }
+  .masthead nav a { font-size: .86rem; padding: 8px 0; }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); }
+  .latest-stories { border-left: 0; border-top: 1px solid var(--ink); padding-left: 0; }
+  .groups { grid-template-columns: 1fr; gap: 0; }
+}
+.latest-stories li img {
+  display: block;
+  width: 104px;
+  height: 60px;
+  margin-bottom: 7px;
+  object-fit: cover;
+}
+</style><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WHO READS THE NEWS">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body><main class="newsroom-home">
+<header class="masthead"><h1><a href="index.html">WHO READS THE NEWS <span>뉴스룸</span></a></h1>
+<nav aria-label="뉴스룸 메뉴"><a href="#planning">기획기사</a><a href="#latest-heading">최신 기사</a></nav>
+</header><section id="planning"><h2>기획기사</h2><div class="planning-layout"><article class="featured-story"><a href="articles/222171932b0f3d08bb00d0d80f6da5ac2d31b65f003b80756357cd6f1f6748a8/index.html"><div class="featured-copy"><h3>광화문 겨울축제 인파, 골목가게 손님 될까…서울시 도보 코스 검토</h3></div><img src="articles/222171932b0f3d08bb00d0d80f6da5ac2d31b65f003b80756357cd6f1f6748a8/photo.jpg" alt="2014년 11월 22일 서울 청계천 등축제에 전시된 뱃사공 모양의 등 작품. 올해 겨울축제에 앞선 과거 행사 자료사진이다. 사진 Ken Eckert·Wikimedia Commons, CC BY-SA 4.0." width="960" height="540" fetchpriority="high"></a></article><aside class="latest-stories" aria-labelledby="latest-heading"><header><h3 id="latest-heading">최신 기사</h3></header><div id="latest-slides"><ul class="latest-page"><li><a href="articles/0f930b7b0048d1a510f46dd503a0c80e8c9d0f5d0b32b3ce2b4cc7830d15ba20/index.html">서울 아파트 토지거래허가 신청 26.8% 급감…강남은 가격 내리고 강북은 올랐다</a></li><li><a href="articles/2e5a362500d5d48ff0dc156120fe6a10be37787ca2d85e6f011f151da660d90b/index.html"><img src="articles/2e5a362500d5d48ff0dc156120fe6a10be37787ca2d85e6f011f151da660d90b/photo.jpg" alt="" width="104" height="60" loading="lazy">서울 기부의 날, 20개 기관 한자리에…나눔이 외로움까지 덜어줄까</a></li><li><a href="articles/a54b6864aa61ee80446a556ef342806e65a148463366e453463d5a7c4f76ff67/index.html">서울광장 스케이트장 18일 개장 예정…1천 원으로 타고 금·토엔 자정 넘어까지</a> <small>연습용</small></li><li><a href="articles/3474a8606df7ff8fdae783bce9996c7d35c71903038bd5f93b840d56ccf41714/index.html"><img src="articles/3474a8606df7ff8fdae783bce9996c7d35c71903038bd5f93b840d56ccf41714/photo.jpg" alt="" width="104" height="60" loading="lazy">2026년 운영 마친 서울야외도서관, 광장의 독서는 일상이 됐을까</a> <small>연습용</small></li></ul></div></aside></div></section></main>
+<script>
+const title = document.querySelector('.featured-copy h3');
+function fitTitle() {
+  if (!title) return;
+  title.style.removeProperty('font-size');
+  let max = parseFloat(getComputedStyle(title).fontSize);
+  while (title.offsetHeight > 2 * parseFloat(getComputedStyle(title).lineHeight) + 1 && max > 1) {
+    max -= .5;
+    title.style.fontSize = max + 'px';
+  }
+}
+fitTitle();
+document.fonts.ready.then(fitTitle);
+addEventListener('resize', fitTitle);
+document.querySelector('.slide-controls')?.addEventListener('click', event => {
+  const button = event.target.closest('[data-slide]');
+  if (!button) return;
+  const pages = Array.from(document.querySelectorAll('.latest-page'));
+  const current = pages.findIndex(page => !page.hidden);
+  pages[current].hidden = true;
+  pages[(current + Number(button.dataset.slide) + pages.length) % pages.length].hidden = false;
+});
+</script></body></html>

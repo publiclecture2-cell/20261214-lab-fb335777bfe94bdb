@@ -1,0 +1,20 @@
+name = "moondo-20261214-room-44"
+main = "worker.mjs"
+compatibility_date = "2026-12-16"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "whoreadsthenews.gltr-ous.us/*", zone_name = "gltr-ous.us" }]
+
+[assets]
+directory = "../newsroom-public"
+binding = "ASSETS"
+run_worker_first = ["/admin", "/admin/*", "/admin-assets/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "wrn-cards-room44"
+database_id = "053f2a71-8f7e-49fc-bfb5-47b4d2da7307"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "wrn-cards-room44"

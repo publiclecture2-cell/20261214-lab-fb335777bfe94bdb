@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 운영 마친 서울야외도서관, 광장의 독서는 일상이 됐을까</title><style>
+@import url("https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css");
+
+:root {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #201d1c;
+  --muted: #625a57;
+  --accent: #b33a32;
+  --soft: #fbf0eb;
+  --line: #ded7d3;
+  color-scheme: light;
+  --editorial: "Nanum Myeongjo", "Batang", serif;
+  font: 16px/1.6 var(--editorial);
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+.newsroom-home { width: 100%; }
+.newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+  width: min(1260px, calc(100% - 72px));
+  margin-inline: auto;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.masthead {
+  display: block;
+  margin-top: 24px;
+  border-top: 5px solid var(--ink);
+}
+.masthead h1 {
+  margin: 22px 0 17px;
+  font: 800 clamp(2rem, 6.2vw, 5.7rem)/1.06 var(--editorial);
+  letter-spacing: -.07em;
+}
+.masthead h1 a { color: var(--accent); text-decoration: none; }
+.masthead h1 span {
+  display: inline-block;
+  margin-left: .5em;
+  color: var(--ink);
+  font-size: .24em;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
+}
+.masthead nav a { padding: 12px 0; color: var(--ink); font-size: .96rem; font-weight: 700; text-decoration: none; }
+.masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { margin-top: 32px; }
+h2 { font-size: 1.25rem; margin-bottom: 10px; }
+h3 { font-size: 1rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h2 span, small, time, footer, dt { color: var(--muted); font-size: .85rem; }
+h2 span { margin-left: 6px; font-weight: 500; }
+#planning { margin-top: 30px; }
+#planning > h2 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; }
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr);
+  gap: clamp(20px, 3.3vw, 46px);
+}
+.featured-story { padding: 0; min-width: 0; }
+.featured-story > a { display: block; color: var(--ink); text-decoration: none; }
+.featured-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-copy { padding: 10px 0 clamp(18px, 3vw, 35px); }
+.featured-copy small { display: block; color: var(--accent); margin-bottom: 7px; }
+.featured-copy h3 {
+  font: 700 clamp(1.75rem, 4.5vw, 3.9rem)/1.17 var(--editorial);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.featured-story a:hover h3 { color: var(--accent); }
+.latest-stories { display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--line); padding-left: clamp(18px, 2.5vw, 32px); }
+.latest-stories header { align-items: center; padding: 10px 0; }
+.latest-stories h3 { font-size: 1.05rem; color: var(--accent); }
+.slide-controls { display: flex; gap: 5px; }
+.slide-controls button {
+  width: 36px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.slide-controls button:hover { background: var(--soft); }
+#latest-slides { flex: 1; display: grid; }
+.latest-page {
+  display: grid;
+  grid-auto-rows: minmax(min-content, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.latest-page[hidden] { display: none; }
+.latest-stories li { display: grid; align-content: center; gap: 6px; padding: 16px 9px 16px 0; border-bottom: 1px solid var(--line); }
+.latest-stories li:last-child { border-bottom: 0; }
+.latest-stories a { color: var(--ink); font-size: clamp(1.1rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.42; word-break: keep-all; overflow-wrap: anywhere; }
+.latest-stories a:hover { color: var(--accent); }
+
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.sources, .new { border-top: 2px solid var(--ink); background: var(--surface); }
+.new { padding: 12px 0; }
+.new h2, .groups h2 { color: var(--accent); }
+.collapsible { margin-top: 32px; }
+.collapsible > summary { display: flex; align-items: center; gap: 10px; list-style: none; }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "▸"; color: var(--accent); font-size: 1rem; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary h2 { margin: 0; }
+.source-group > summary { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+article { padding: 14px 18px; }
+article + article { border-top: 1px solid var(--line); }
+article p { margin-top: 7px; }
+.new header > a, summary { font-size: .87rem; }
+.entry { margin-top: 5px; overflow-wrap: anywhere; }
+time, #drafts small { display: block; }
+.ready, .pending { font-size: .78rem; white-space: nowrap; }
+.ready { color: #37634b; }
+.pending { color: #875118; }
+details { margin-top: 8px; }
+summary { cursor: pointer; }
+footer { border-top: 1px solid var(--ink); margin-top: 32px; padding: 18px 0 34px; }
+footer dl { display: flex; flex-wrap: wrap; gap: 8px 32px; font-variant-numeric: tabular-nums; }
+footer dd { color: var(--ink); font-weight: 650; }
+footer p { margin-top: 8px; }
+
+.draft { max-width: 730px; margin-top: 24px; border-top: 5px solid var(--ink); padding: 22px 0 36px; }
+.story-home { font-weight: 700; }
+.draft h1 {
+  margin: .5em 0;
+  font: 700 clamp(1.9rem, 4vw, 3.25rem)/1.15 var(--editorial);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.draft p { margin: 1em 0; }
+#drafts form { margin-top: 8px; }
+#drafts button, .planning-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--accent);
+  background: var(--paper);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#drafts button:hover, .planning-link:hover { background: var(--soft); }
+#planning-records:not(:empty) { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+#planning-records a { margin-right: 8px; }
+.feature { font-size: clamp(1rem, 2.2vw, 1.12rem); line-height: 1.85; }
+.feature .lead { font-size: 1.12em; font-weight: 700; }
+.feature section { border-top: 1px solid var(--line); padding-top: 15px; }
+.feature h2 { color: var(--accent); }
+.feature figure { margin: 26px 0; }
+.feature img { display: block; width: 100%; height: auto; }
+.feature figcaption, .feature .references { color: var(--muted); font-size: .85rem; }
+.connection-help { margin: 12px 0; padding: 10px 12px; background: var(--soft); font-size: .9rem; }
+.connection-help h4 { margin: 0; }
+.connection-help ol { margin: 5px 0; padding-left: 1.4em; }
+
+@media (max-width: 690px) {
+  main { width: calc(100% - 32px); }
+  .newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+    width: calc(100% - 32px);
+  }
+  .masthead { margin-top: 12px; }
+  .masthead h1 { margin: 15px 0 12px; }
+  .masthead h1 span { font-size: .43em; }
+  .masthead nav a { font-size: .86rem; padding: 8px 0; }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); }
+  .latest-stories { border-left: 0; border-top: 1px solid var(--ink); padding-left: 0; }
+  .groups { grid-template-columns: 1fr; gap: 0; }
+}
+</style><link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="../../icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WHO READS THE NEWS">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body><main class="draft feature"><a class="story-home" href="../../index.html#planning">WHO READS THE NEWS · 기획기사</a><p><small>연습용 기획기사</small></p>
+<h1>2026년 운영 마친 서울야외도서관, 광장의 독서는 일상이 됐을까</h1><p class="lead">서울야외도서관은 2026년 4월 23일 광화문과 청계천에서, 5월 1일 서울광장에서 문을 열어 11월 1일 올해 운영을 마쳤다. 서울시는 도심 세 거점에 약 187만 명이 방문했다고 집계했다. 도심 한복판에서 책을 펼칠 자리를 만든 이 사업의 다음 과제는 누가 그 자리를 이용했고, 광장에서 시작한 독서가 생활 속에서 이어졌는지 확인하는 일이다.</p><figure><img src="photo.jpg" alt="2024년 10월 24일 서울광장에서 운영된 야외도서관. 자료사진."><figcaption>2024년 10월 24일 서울광장에서 운영된 야외도서관. 자료사진. <a href="https://commons.wikimedia.org/wiki/File:Seoul_Outdoor_Library_(Seoul_Plaza)_2024-10-24_2.jpg" target="_blank" rel="noopener noreferrer">Narumi.SBT / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · 원본 그대로</figcaption></figure>
+<section><h2>서울광장 한 곳에서 출발한 실험</h2><p>서울야외도서관은 2022년 서울광장에서 시작했다. 이듬해 광화문광장, 2024년 청계천이 합류했다. 서울시 정책 페이지는 2024년 방문객을 313만여 명으로 집계했고, 같은 해 11월 서울시 보도자료는 약 300만 명으로 발표했다. 두 자료는 서울시가 공개한 수치로, 2024년 방문 규모를 대략 확인할 수 있다.</p><p>2025년 정책 페이지에는 팝업과 자치구 야외도서관을 포함한 운영 범위가 적혀 있다. 반면 2026년 약 187만 명은 서울광장·광화문광장·청계천의 연간 집계다. 2022년 이후 누적 1천만 명에는 팝업과 자치구가 포함된다. 11월 연합뉴스와 뉴스핌이 보도한 두 수치는 모두 같은 서울시 발표에 근거한다. 연간 방문 흐름을 비교하려면 같은 거점과 운영 기간, 같은 계수 기준으로 집계한 자료가 필요하다.</p><p>방문객을 어떻게 세느냐는 시의회에서도 제기된 문제다. 서울도서관이 제출한 자료에 따르면 2023년에는 좌석 회전율과 비좌석 이용자 현장 계측을 활용했고, 2024년에는 과다 집계와 오류를 점검하기 위해 서울 실시간 도시데이터의 혼잡도 정보와 대조했다. 2026년 집계에서도 같은 기준이 적용됐는지, 통행인과 반복 방문은 어떻게 처리했는지가 남아 있다.</p><p class="references"><a href="https://www.seoul.go.kr/myseoulstory/library/" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=423932" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.yna.co.kr/view/AKR20261104034200004" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.newspim.com/news/view/20261104000185" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0065815.pdf?time=20260525194745#page=77" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>이용자가 본 광장, 책을 들고 잠시 머물 자리</h2><p>4월 13일 서울시 발표와 당일 연합뉴스 보도에 나온 개장 일정은 이후 현장 기록과 일치한다. 서울시 소통포털에 글을 쓴 정향선 시민기자는 4월 23일 광화문에서 베르나르 베르베르 화상 대담을 보고, 청계천에서는 물결서가와 독서등 대여를 기록했다. 이은정 시민기자는 5월 1일 서울광장 개장 현장에서 아이와 함께 온 가족과 자리를 잡고 쉬는 외국인 관광객을 봤다.</p><p>두 기록에는 작가를 만나러 온 독자와 도심 나들이 중 광장에 머문 가족이 등장한다. 공연이나 대담이 방문 계기가 될 수 있고, 돗자리와 독서등은 책을 펼쳐 머무는 데 필요한 물품이다. 이 기록이 보여주는 범위는 개장일 현장이다. 평소 주말에도 자리를 쉽게 구할 수 있었는지, 휠체어나 유아차로 서가와 좌석까지 이동하기 편했는지는 별도로 확인할 문제다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=456107" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.yna.co.kr/view/AKR20260413025500004" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://mediahub.seoul.go.kr/archives/2017936" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://mediahub.seoul.go.kr/archives/2018031" target="_blank" rel="noopener noreferrer">근거 4</a></p></section><section><h2>서울시가 넓힌 외국인 프로그램, 계획과 실적 사이</h2><p>서울시는 봄 개장 발표에서 외국인 대상 도보 투어와 주한 대사관·문화원이 참여하는 여행도서관을 확대하겠다고 밝혔다. 도보 투어는 참가자가 세 거점을 돌며 독서 공간을 체험하는 프로그램이다. 여행도서관은 서울광장에서 다른 나라의 책과 문화를 만나는 행사다. 시민기자 이다현의 현장 기사에는 서울광장에 마련된 키르기스스탄 여행도서관 부스가 나온다.</p><p>도보 투어는 4월 서울시 발표와 이를 인용한 연합뉴스 기사에서 20회 운영할 계획이었다. 11월 서울시 발표를 전한 뉴스핌과 뉴스힘은 실제 운영을 13회로, 참가 신청을 377명으로 보도했다. 두 매체의 실적 수치는 같은 서울시 발표에서 나왔다. 예정 회차가 줄어든 이유와 신청자 가운데 실제 참가한 인원은 확인이 필요하다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=456107" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.yna.co.kr/view/AKR20260413025500004" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://mediahub.seoul.go.kr/archives/2018211" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.newspim.com/news/view/20261104000185" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://www.newshim.kr/news/view/1065585635498918" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>2027년 4월 재개장 예정, 생활권 확대의 조건은</h2><p>서울시는 2027년 4월 재개장을 예고했다. 민수홍 서울시 문화본부장은 11월 운영 결산을 발표하며 시민이 가까운 곳에서 책과 함께 쉴 수 있도록 공간과 프로그램을 마련하겠다는 방향을 밝혔다. 서울시는 앞서 4월에 17개 자치구를 지원할 계획이라고 발표했다. 시의회 자료에는 자치구 전반으로 형평성 있게 확대할 필요가 있다는 건의도 실렸다. 지원 계획이 주민의 이용 기회로 이어졌는지는 실제 운영한 장소와 일수, 대중교통과 보행 접근성을 함께 봐야 판단할 수 있다.</p><p>날씨는 실제 운영 일수를 좌우한다. 공식 이용 안내에 따르면 비가 오면 야외 운영을 취소하거나 변경할 수 있으며, 광화문 책마당의 실내 라운지는 우천으로 야외 운영이 취소돼도 문을 연다. 서울시 안내에는 시즌 마지막 날인 11월 1일 청계천 거점이 비로 운영되지 않은 사례가 기록돼 있다. 내년 운영을 평가하려면 거점별 취소 일수와 대체 공간, 방문 뒤 재방문이나 지역 도서관 이용으로 이어졌는지를 확인할 자료가 필요하다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=456107" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.newspim.com/news/view/20261104000185" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0071548.pdf?time=20260616143615#page=59" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://seouloutdoorlibrary.kr/user/faq/selectPageListFaq.do" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://seoulfuture365.kr/contents/106" target="_blank" rel="noopener noreferrer">근거 5</a></p></section>
+<p><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=456107" target="_blank" rel="noopener noreferrer">출발 자료 원문</a></p>
+<h2>더 확인할 질문</h2><ol><li>서울도서관은 연도별로 같은 거점과 기간을 적용한 방문 집계표를 공개할 수 있나? 통행인과 반복 방문은 어떤 기준으로 셌나?</li><li>외국인 도보 투어가 당초 계획보다 적게 열린 이유는 무엇이며, 실제 참가 인원과 출석률은 얼마였나?</li><li>2026년 지원 계획에 포함된 자치구 가운데 실제 운영을 마친 곳은 어디이며, 구별 운영 일수와 우천 대체 공간은 어떻게 달랐나?</li><li>2027년 재개장에 앞서 휠체어·유아차 이용자의 접근과 좌석 이용을 어떻게 점검하고, 재방문이나 지역 도서관 이용으로 이어지는지 어떻게 살필 계획인가?</li></ol>
+<p class="references">공개된 방문객 수는 연도별 운영 범위가 다르고 집계 방식의 일치 여부도 확인되지 않아 추세 그래프를 생략했다.</p>
+</main></body></html>

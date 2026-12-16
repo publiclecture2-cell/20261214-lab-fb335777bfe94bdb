@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울 기부의 날, 20개 기관 한자리에…나눔이 외로움까지 덜어줄까</title><style>
+@import url("https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css");
+
+:root {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #201d1c;
+  --muted: #625a57;
+  --accent: #b33a32;
+  --soft: #fbf0eb;
+  --line: #ded7d3;
+  color-scheme: light;
+  --editorial: "Nanum Myeongjo", "Batang", serif;
+  font: 16px/1.6 var(--editorial);
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+.newsroom-home { width: 100%; }
+.newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+  width: min(1260px, calc(100% - 72px));
+  margin-inline: auto;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.masthead {
+  display: block;
+  margin-top: 24px;
+  border-top: 5px solid var(--ink);
+}
+.masthead h1 {
+  margin: 22px 0 17px;
+  font: 800 clamp(2rem, 6.2vw, 5.7rem)/1.06 var(--editorial);
+  letter-spacing: -.07em;
+}
+.masthead h1 a { color: var(--accent); text-decoration: none; }
+.masthead h1 span {
+  display: inline-block;
+  margin-left: .5em;
+  color: var(--ink);
+  font-size: .24em;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
+}
+.masthead nav a { padding: 12px 0; color: var(--ink); font-size: .96rem; font-weight: 700; text-decoration: none; }
+.masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { margin-top: 32px; }
+h2 { font-size: 1.25rem; margin-bottom: 10px; }
+h3 { font-size: 1rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h2 span, small, time, footer, dt { color: var(--muted); font-size: .85rem; }
+h2 span { margin-left: 6px; font-weight: 500; }
+#planning { margin-top: 30px; }
+#planning > h2 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; }
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr);
+  gap: clamp(20px, 3.3vw, 46px);
+}
+.featured-story { padding: 0; min-width: 0; }
+.featured-story > a { display: block; color: var(--ink); text-decoration: none; }
+.featured-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-copy { padding: 10px 0 clamp(18px, 3vw, 35px); }
+.featured-copy small { display: block; color: var(--accent); margin-bottom: 7px; }
+.featured-copy h3 {
+  font: 700 clamp(1.75rem, 4.5vw, 3.9rem)/1.17 var(--editorial);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.featured-story a:hover h3 { color: var(--accent); }
+.latest-stories { display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--line); padding-left: clamp(18px, 2.5vw, 32px); }
+.latest-stories header { align-items: center; padding: 10px 0; }
+.latest-stories h3 { font-size: 1.05rem; color: var(--accent); }
+.slide-controls { display: flex; gap: 5px; }
+.slide-controls button {
+  width: 36px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.slide-controls button:hover { background: var(--soft); }
+#latest-slides { flex: 1; display: grid; }
+.latest-page {
+  display: grid;
+  grid-auto-rows: minmax(min-content, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.latest-page[hidden] { display: none; }
+.latest-stories li { display: grid; align-content: center; gap: 6px; padding: 16px 9px 16px 0; border-bottom: 1px solid var(--line); }
+.latest-stories li:last-child { border-bottom: 0; }
+.latest-stories a { color: var(--ink); font-size: clamp(1.1rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.42; word-break: keep-all; overflow-wrap: anywhere; }
+.latest-stories a:hover { color: var(--accent); }
+
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.sources, .new { border-top: 2px solid var(--ink); background: var(--surface); }
+.new { padding: 12px 0; }
+.new h2, .groups h2 { color: var(--accent); }
+.collapsible { margin-top: 32px; }
+.collapsible > summary { display: flex; align-items: center; gap: 10px; list-style: none; }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "▸"; color: var(--accent); font-size: 1rem; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary h2 { margin: 0; }
+.source-group > summary { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+article { padding: 14px 18px; }
+article + article { border-top: 1px solid var(--line); }
+article p { margin-top: 7px; }
+.new header > a, summary { font-size: .87rem; }
+.entry { margin-top: 5px; overflow-wrap: anywhere; }
+time, #drafts small { display: block; }
+.ready, .pending { font-size: .78rem; white-space: nowrap; }
+.ready { color: #37634b; }
+.pending { color: #875118; }
+details { margin-top: 8px; }
+summary { cursor: pointer; }
+footer { border-top: 1px solid var(--ink); margin-top: 32px; padding: 18px 0 34px; }
+footer dl { display: flex; flex-wrap: wrap; gap: 8px 32px; font-variant-numeric: tabular-nums; }
+footer dd { color: var(--ink); font-weight: 650; }
+footer p { margin-top: 8px; }
+
+.draft { max-width: 730px; margin-top: 24px; border-top: 5px solid var(--ink); padding: 22px 0 36px; }
+.story-home { font-weight: 700; }
+.draft h1 {
+  margin: .5em 0;
+  font: 700 clamp(1.9rem, 4vw, 3.25rem)/1.15 var(--editorial);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.draft p { margin: 1em 0; }
+#drafts form { margin-top: 8px; }
+#drafts button, .planning-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--accent);
+  background: var(--paper);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#drafts button:hover, .planning-link:hover { background: var(--soft); }
+#planning-records:not(:empty) { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+#planning-records a { margin-right: 8px; }
+.feature { font-size: clamp(1rem, 2.2vw, 1.12rem); line-height: 1.85; }
+.feature .lead { font-size: 1.12em; font-weight: 700; }
+.feature section { border-top: 1px solid var(--line); padding-top: 15px; }
+.feature h2 { color: var(--accent); }
+.feature figure { margin: 26px 0; }
+.feature img { display: block; width: 100%; height: auto; }
+.feature figcaption, .feature .references { color: var(--muted); font-size: .85rem; }
+.connection-help { margin: 12px 0; padding: 10px 12px; background: var(--soft); font-size: .9rem; }
+.connection-help h4 { margin: 0; }
+.connection-help ol { margin: 5px 0; padding-left: 1.4em; }
+
+@media (max-width: 690px) {
+  main { width: calc(100% - 32px); }
+  .newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+    width: calc(100% - 32px);
+  }
+  .masthead { margin-top: 12px; }
+  .masthead h1 { margin: 15px 0 12px; }
+  .masthead h1 span { font-size: .43em; }
+  .masthead nav a { font-size: .86rem; padding: 8px 0; }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); }
+  .latest-stories { border-left: 0; border-top: 1px solid var(--ink); padding-left: 0; }
+  .groups { grid-template-columns: 1fr; gap: 0; }
+}
+</style><link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="../../icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WHO READS THE NEWS">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body><main class="draft feature"><a class="story-home" href="../../index.html#planning">WHO READS THE NEWS · 기획기사</a>
+<h1>서울 기부의 날, 20개 기관 한자리에…나눔이 외로움까지 덜어줄까</h1><p class="lead">서울시가 15일 동대문디자인플라자(DDP)에서 기부의 날 기념행사를 열었다. 20개 기관이 사회공헌 사례를 공유하고 시민들은 외로움 상담과 라면 기부에 참여했다. 지난해 민관 기부 네트워크를 출범시킨 서울시는 올해 나눔의 목표에 사회적 고립 해소를 더했다. 기부가 이웃과의 지속적인 만남으로 이어질 수 있을지가 과제다.</p><figure><img src="photo.jpg" alt="2014년 3월 26일 촬영한 서울 동대문디자인플라자(DDP)와 주변 공원의 저녁 풍경. 2026년 기부의 날 기념행사가 열린 장소의 자료사진이다. 사진 Nestor Lacle, Wikimedia Commons, CC BY 2.0."><figcaption>2014년 3월 26일 촬영한 서울 동대문디자인플라자(DDP)와 주변 공원의 저녁 풍경. 2026년 기부의 날 기념행사가 열린 장소의 자료사진이다. 사진 Nestor Lacle, Wikimedia Commons, CC BY 2.0. <a href="https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_%26_Park.jpg" target="_blank" rel="noopener noreferrer">Nestor Lacle / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a> · 원본 그대로</figcaption></figure>
+<section><h2>라면 기부함 옆에 외로움 상담 부스</h2><p>이날 열린 ‘서울 나눔-네트워크 페어’에는 기부와 상담을 한자리에서 경험할 수 있는 공간이 마련됐다. 서울마음편의점 체험 부스에서는 외로움을 스스로 진단하고 전문가와 상담할 수 있었다. 라면 기부함과 어르신들이 손글씨로 쓴 위로의 문구를 전하는 자판기도 등장했다.</p><p>서울시는 기부문화 확산에 기여한 개인 3명과 단체 7곳에 시장 표창을 수여했다. 시각장애인을 위한 기부 콘서트를 열어온 가수 겸 배우 최수영과 재난구호 성금 기부 등에 참여한 배우 정일우, 어린이 기부교육을 진행한 해피빈 등이 수상했다.</p><p>행사 참여 기관이 20곳이라는 수치는 서울시 보도자료와 당일 연합뉴스 보도에서 일치한다. 연합뉴스 역시 서울시 발표를 토대로 보도했다. 전자신문의 현장 사진 보도에서도 최수영과 정일우의 참석과 수상이 확인된다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472204" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.yna.co.kr/view/AKR20261215091400004" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.etnews.com/20261215000319" target="_blank" rel="noopener noreferrer">근거 3</a></p></section><section><h2>지난해 손잡은 40개 기관, 올해는 무엇을 했나</h2><p>서울시는 2025년 12월 2일 첫 서울 나눔-이음 기념식을 열고 기업과 비영리단체 등이 참여하는 민관 협력 네트워크의 공동선언을 발표했다. 당시 위촉된 기관·단체·기업은 40곳이었다. 대한적십자사 서울지사와 사회복지공동모금회 서울지회, 해피빈 등도 이름을 올렸다.</p><p>이후 네트워크는 학생 대상 기부교육과 취약계층 지원 사업을 함께 추진했다. 올해 표창 대상에는 어린이에게 기부를 가르친 해피빈과 취약계층 의료비를 지원한 생명보험협회가 포함됐다. 기부자를 늘리는 교육과 당장 도움이 필요한 사람에게 비용을 지원하는 사업이 함께 진행된 셈이다.</p><p>지난해 위촉된 40곳은 네트워크 구성 기관 수이고 올해 20곳은 행사 참여 기관 수다. 두 수치를 비교해 참여 규모가 절반으로 줄었다고 해석할 수 없다. 기관별로 어떤 사업을 얼마나 지속했는지는 별도로 살펴봐야 한다.</p><p class="references"><a href="https://news.seoul.go.kr/gov/archives/573670" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://news.seoul.go.kr/gov/archives/573664?listPage=1" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.yna.co.kr/view/AKR20261215091400004" target="_blank" rel="noopener noreferrer">근거 3</a></p></section><section><h2>이용자가 꼽은 변화는 ‘집 밖에 갈 곳이 생긴 것’</h2><p>기부가 외로움 해소에 어떤 역할을 할 수 있을지 가늠할 사례는 행사장에 소개된 서울마음편의점이다. 2025년 3월 문을 연 이곳은 시민들이 쉬면서 대화를 나누고 필요한 상담과 복지서비스를 안내받을 수 있는 공간이다.</p><p>서울시복지재단이 2025년 8~9월 이용자 301명을 조사한 결과, 응답자의 91.3%가 서비스와 프로그램에 만족한다고 답했다. 이용 전후 외로움·고립감은 평균 6.07점에서 5.33점으로 낮아졌다.</p><p>특히 외로움이 줄었다고 답한 이용자 가운데 73.5%는 외로울 때 집을 나와 갈 공간이 생겼다는 점을, 53.5%는 새로운 사람을 만날 기회가 생겼다는 점을 꼽았다. 물품을 전달한 뒤에도 사람들이 다시 찾아올 수 있는 장소가 왜 중요한지 보여주는 대목이다.</p><p>서울시 발표와 연합뉴스 보도에 나온 수치는 같은 재단 조사에 근거한다. 이용자 만족도 조사만으로 기부가 외로움을 얼마나 줄였는지, 그 변화가 얼마나 오래 이어졌는지까지 판단하기는 어렵다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=454740" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.yna.co.kr/view/AKR20260323038000004" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://news.seoul.go.kr/welfare/archives/569285" target="_blank" rel="noopener noreferrer">근거 3</a></p></section><section><h2>퇴근 뒤에도 갈 수 있을까…동네마다 다른 운영시간</h2><p>이용자에게는 생활시간에 맞춰 찾아갈 수 있는지가 중요하다. 서울시가 2026년 7월 공개한 운영 안내를 보면 서울마음편의점 동대문점은 평일 오후 6시에 문을 닫는다. 강북점은 평일 오후 8시 30분까지 운영하고 토요일에도 문을 연다. 직장인의 접근성은 거주지에 따라 달라질 수 있다.</p><p>운영을 맡은 지역 복지관에는 방문자를 맞을 인력과 상담 이후 지원을 이어갈 체계가 필요하다. 서울시는 고립을 경험한 활동가가 말벗이 되고, 필요한 경우 지역 고립가구 전담기구로 연결하는 방식으로 사업을 운영하고 있다.</p><p>서울시와 민간기관은 이날 기념식에서 사회적 연결을 위한 협력을 확대하겠다고 밝혔다. 다만 이번 행사에서 모인 물품의 배분처와 상담 이후 지역 복지기관으로 연결된 인원, 지속적인 지원에 필요한 재원은 공개된 행사 자료에서 확인되지 않았다. 향후 사업의 성과를 판단하려면 기부 규모와 함께 지원받은 시민의 재방문과 관계 회복 과정도 살펴야 한다.</p><p class="references"><a href="https://news.seoul.go.kr/welfare/archives/569285" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=454740" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472204" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.yna.co.kr/view/AKR20261215091400004" target="_blank" rel="noopener noreferrer">근거 4</a></p></section>
+<p><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472204" target="_blank" rel="noopener noreferrer">출발 자료 원문</a></p>
+<h2>더 확인할 질문</h2><ol><li>서울시는 이번 행사에서 모인 라면과 기부 물품을 어느 기관에 얼마나 전달하며, 배분 결과를 언제 공개할 계획인가?</li><li>서울 나눔-이음에 위촉된 40개 기관 가운데 올해 실제 공동사업을 진행한 곳은 몇 곳이며, 지원받은 시민은 중복을 제외하면 몇 명인가?</li><li>서울마음편의점 이용자 중 재방문하거나 지역 복지서비스로 연결된 사람의 비율은 얼마이며, 상담 이후 외로움의 변화도 추적하고 있는가?</li><li>평일 저녁과 주말 운영을 확대하려면 지역 복지관에 얼마의 인건비와 추가 인력이 필요하며, 서울시와 민간기관은 이를 어떻게 분담할 계획인가?</li></ol>
+<p class="references">네트워크 위촉 기관 수와 행사 참여 기관 수는 집계 대상이 다르고 이용자 조사도 기부 자체의 효과를 측정한 자료가 아니어서 비교 그래프를 생략한다.</p>
+</main></body></html>

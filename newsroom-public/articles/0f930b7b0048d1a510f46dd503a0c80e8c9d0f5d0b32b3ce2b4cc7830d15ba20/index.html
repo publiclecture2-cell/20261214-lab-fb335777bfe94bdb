@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서울 아파트 토지거래허가 신청 26.8% 급감…강남은 가격 내리고 강북은 올랐다</title><style>
+@import url("https://fonts.googleapis.com/earlyaccess/nanummyeongjo.css");
+
+:root {
+  --paper: #fff;
+  --surface: #fff;
+  --ink: #201d1c;
+  --muted: #625a57;
+  --accent: #b33a32;
+  --soft: #fbf0eb;
+  --line: #ded7d3;
+  color-scheme: light;
+  --editorial: "Nanum Myeongjo", "Batang", serif;
+  font: 16px/1.6 var(--editorial);
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
+.newsroom-home { width: 100%; }
+.newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+  width: min(1260px, calc(100% - 72px));
+  margin-inline: auto;
+}
+h1, h2, h3, p, dl, dd { margin: 0; }
+a { color: var(--accent); text-underline-offset: .19em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.masthead {
+  display: block;
+  margin-top: 24px;
+  border-top: 5px solid var(--ink);
+}
+.masthead h1 {
+  margin: 22px 0 17px;
+  font: 800 clamp(2rem, 6.2vw, 5.7rem)/1.06 var(--editorial);
+  letter-spacing: -.07em;
+}
+.masthead h1 a { color: var(--accent); text-decoration: none; }
+.masthead h1 span {
+  display: inline-block;
+  margin-left: .5em;
+  color: var(--ink);
+  font-size: .24em;
+  letter-spacing: .03em;
+  white-space: nowrap;
+}
+.masthead nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 clamp(14px, 3vw, 40px);
+  border-top: 1px solid var(--line);
+  border-bottom: 2px solid var(--ink);
+}
+.masthead nav a { padding: 12px 0; color: var(--ink); font-size: .96rem; font-weight: 700; text-decoration: none; }
+.masthead nav a:hover { color: var(--accent); text-decoration: underline; }
+
+section { margin-top: 32px; }
+h2 { font-size: 1.25rem; margin-bottom: 10px; }
+h3 { font-size: 1rem; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+h2 span, small, time, footer, dt { color: var(--muted); font-size: .85rem; }
+h2 span { margin-left: 6px; font-weight: 500; }
+#planning { margin-top: 30px; }
+#planning > h2 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; }
+.planning-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(220px, 3fr);
+  gap: clamp(20px, 3.3vw, 46px);
+}
+.featured-story { padding: 0; min-width: 0; }
+.featured-story > a { display: block; color: var(--ink); text-decoration: none; }
+.featured-story img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured-copy { padding: 10px 0 clamp(18px, 3vw, 35px); }
+.featured-copy small { display: block; color: var(--accent); margin-bottom: 7px; }
+.featured-copy h3 {
+  font: 700 clamp(1.75rem, 4.5vw, 3.9rem)/1.17 var(--editorial);
+  letter-spacing: -.055em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.featured-story a:hover h3 { color: var(--accent); }
+.latest-stories { display: flex; flex-direction: column; min-width: 0; border-left: 1px solid var(--line); padding-left: clamp(18px, 2.5vw, 32px); }
+.latest-stories header { align-items: center; padding: 10px 0; }
+.latest-stories h3 { font-size: 1.05rem; color: var(--accent); }
+.slide-controls { display: flex; gap: 5px; }
+.slide-controls button {
+  width: 36px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.slide-controls button:hover { background: var(--soft); }
+#latest-slides { flex: 1; display: grid; }
+.latest-page {
+  display: grid;
+  grid-auto-rows: minmax(min-content, 1fr);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+}
+.latest-page[hidden] { display: none; }
+.latest-stories li { display: grid; align-content: center; gap: 6px; padding: 16px 9px 16px 0; border-bottom: 1px solid var(--line); }
+.latest-stories li:last-child { border-bottom: 0; }
+.latest-stories a { color: var(--ink); font-size: clamp(1.1rem, 1.9vw, 1.5rem); font-weight: 700; line-height: 1.42; word-break: keep-all; overflow-wrap: anywhere; }
+.latest-stories a:hover { color: var(--accent); }
+
+.groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.sources, .new { border-top: 2px solid var(--ink); background: var(--surface); }
+.new { padding: 12px 0; }
+.new h2, .groups h2 { color: var(--accent); }
+.collapsible { margin-top: 32px; }
+.collapsible > summary { display: flex; align-items: center; gap: 10px; list-style: none; }
+.collapsible > summary::-webkit-details-marker { display: none; }
+.collapsible > summary::after { content: "▸"; color: var(--accent); font-size: 1rem; }
+.collapsible[open] > summary::after { transform: rotate(90deg); }
+.collapsible > summary h2 { margin: 0; }
+.source-group > summary { padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+article { padding: 14px 18px; }
+article + article { border-top: 1px solid var(--line); }
+article p { margin-top: 7px; }
+.new header > a, summary { font-size: .87rem; }
+.entry { margin-top: 5px; overflow-wrap: anywhere; }
+time, #drafts small { display: block; }
+.ready, .pending { font-size: .78rem; white-space: nowrap; }
+.ready { color: #37634b; }
+.pending { color: #875118; }
+details { margin-top: 8px; }
+summary { cursor: pointer; }
+footer { border-top: 1px solid var(--ink); margin-top: 32px; padding: 18px 0 34px; }
+footer dl { display: flex; flex-wrap: wrap; gap: 8px 32px; font-variant-numeric: tabular-nums; }
+footer dd { color: var(--ink); font-weight: 650; }
+footer p { margin-top: 8px; }
+
+.draft { max-width: 730px; margin-top: 24px; border-top: 5px solid var(--ink); padding: 22px 0 36px; }
+.story-home { font-weight: 700; }
+.draft h1 {
+  margin: .5em 0;
+  font: 700 clamp(1.9rem, 4vw, 3.25rem)/1.15 var(--editorial);
+  letter-spacing: -.045em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.draft p { margin: 1em 0; }
+#drafts form { margin-top: 8px; }
+#drafts button, .planning-link {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--accent);
+  background: var(--paper);
+  font: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#drafts button:hover, .planning-link:hover { background: var(--soft); }
+#planning-records:not(:empty) { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+#planning-records a { margin-right: 8px; }
+.feature { font-size: clamp(1rem, 2.2vw, 1.12rem); line-height: 1.85; }
+.feature .lead { font-size: 1.12em; font-weight: 700; }
+.feature section { border-top: 1px solid var(--line); padding-top: 15px; }
+.feature h2 { color: var(--accent); }
+.feature figure { margin: 26px 0; }
+.feature img { display: block; width: 100%; height: auto; }
+.feature figcaption, .feature .references { color: var(--muted); font-size: .85rem; }
+.connection-help { margin: 12px 0; padding: 10px 12px; background: var(--soft); font-size: .9rem; }
+.connection-help h4 { margin: 0; }
+.connection-help ol { margin: 5px 0; padding-left: 1.4em; }
+
+@media (max-width: 690px) {
+  main { width: calc(100% - 32px); }
+  .newsroom-home > :not(#planning), #planning > h2, .planning-layout {
+    width: calc(100% - 32px);
+  }
+  .masthead { margin-top: 12px; }
+  .masthead h1 { margin: 15px 0 12px; }
+  .masthead h1 span { font-size: .43em; }
+  .masthead nav a { font-size: .86rem; padding: 8px 0; }
+  .planning-layout { grid-template-columns: minmax(0, 1fr); }
+  .latest-stories { border-left: 0; border-top: 1px solid var(--ink); padding-left: 0; }
+  .groups { grid-template-columns: 1fr; gap: 0; }
+}
+</style><link rel="manifest" href="../../manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="../../icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="WHO READS THE NEWS">
+<meta name="theme-color" content="#ffffff">
+</head>
+<body><main class="draft feature"><a class="story-home" href="../../index.html#planning">WHO READS THE NEWS · 기획기사</a>
+<h1>서울 아파트 토지거래허가 신청 26.8% 급감…강남은 가격 내리고 강북은 올랐다</h1><p class="lead">11월 서울 아파트 토지거래허가 신규 신청이 2,867건으로 줄어 지난해 10월 서울 전역 지정 이후 월간 최저치를 기록했다. 서울 전체 신청가격도 전월보다 0.18% 하락했다. 그러나 강남 3구와 용산구의 신청가격이 2.30% 떨어지는 동안 강북권은 0.70% 올랐다. 거래를 추진하는 사람은 서울 전역에서 줄었지만, 가격이 움직이는 방향은 지역마다 달랐다.</p>
+<section><h2>4월 정점 찍고 두 달 반등…11월 다시 꺾였다</h2><p>서울시가 15일 발표한 11월 아파트 토지거래허가 신규 신청은 10월 3,916건보다 1,049건 줄었다. 감소율은 26.8%다. 지난해 10월 20일 서울 전역으로 허가구역이 확대된 이후 한 달 전체를 집계한 달 가운데 가장 적었다.</p><p>올해 신청 건수는 4월 정점을 찍은 뒤 감소하다 9월과 10월 두 달 연속 늘었다. 11월 들어 다시 감소하면서 4월의 3분의 1 수준으로 내려갔다.</p><p>과거 수치를 비교할 때는 집계 시점도 살펴야 한다. 서울시가 6월 실적을 발표할 당시 4월 신청은 8,925건이었지만 이번 발표를 인용한 보도에서는 8,886건이다. 서울시는 허가대장 집계 기준일에 따라 수치가 달라질 수 있다고 설명해 왔다. 이번 신청 건수를 보도한 여러 매체도 같은 서울시 발표를 인용했다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176&amp;srchCtgry=465" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=461382" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://biz.heraldcorp.com/article/10969186" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.fnnews.com/news/202612150747113007" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://www.ksw-news.com/news/articleView.html?idxno=3076271" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>강북권 비중 44.8%…실제 신청은 374건 줄었다</h2><p>서울시가 구분한 4개 권역 모두 신청이 감소했다. 강남·서초·송파·용산구는 624건에서 432건으로 30.8% 줄었다. 서남권 4개 구는 30.5%, 한강벨트 7개 구는 28.7% 감소했다.</p><p>노원·도봉·성북·은평구 등을 포함한 강북권 10개 구의 신청은 1,658건에서 1,284건으로 줄었다. 감소 건수는 374건으로 가장 많았지만 감소율은 22.6%로 가장 낮았다. 다른 권역의 신청이 더 가파르게 줄면서 서울 전체에서 차지하는 비중은 42.3%에서 44.8%로 높아졌다.</p><p>가격에서는 격차가 더 뚜렷했다. 강남 3구와 용산구의 신청가격은 10월 0.93% 하락한 데 이어 11월 2.30% 떨어졌다. 강북권은 같은 기간 상승률이 0.62%에서 0.70%로 커졌다. 서울시는 강남권의 가격 하락에 대출 규제와 금융 부담, 세 부담에 대한 우려가 복합적으로 작용했을 가능성을 제시했다. 강남권 매수자가 강북권으로 옮겨갔는지는 이번 집계로 확인할 수 없다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176&amp;srchCtgry=465" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://biz.heraldcorp.com/article/10969186" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.ksw-news.com/news/articleView.html?idxno=3076271" target="_blank" rel="noopener noreferrer">근거 3</a></p></section><section><h2>서울시 신청가격은 하락, 부동산원 매매가격은 상승</h2><p>같은 날 발표된 한국부동산원의 11월 전국주택가격동향조사에서는 서울 아파트 매매가격이 전월보다 0.24% 올랐다. 서울시가 집계한 허가 신청가격의 하락과 방향이 엇갈렸다.</p><p>두 통계가 포착하는 시장의 범위가 다르다. 서울시는 매매계약에 앞서 자치구에 접수된 허가 신청을 집계한다. 한국부동산원은 표본주택을 대상으로 시장의 전반적인 가격 변화를 조사해 지수를 산출한다. 허가 신청이 줄거나 신청가격이 내려갔다고 같은 달 서울 아파트 실거래량과 실거래가격도 그만큼 떨어졌다고 해석할 수 없는 이유다.</p><p>서울시는 허가 신청부터 계약까지 걸리는 기간에 생기는 정보 공백을 줄이기 위해 매월 신청 현황을 공개하고 있다. 매수자에게는 최근 협상 가격의 방향을 가늠할 자료가 된다. 실제로 집을 사려는 단지의 시세를 판단하려면 같은 면적의 후속 계약가격과 거래 건수를 함께 살펴야 한다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176&amp;srchCtgry=465" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=461382" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.reb.or.kr/reb/cm/cntnts/cntntsView.do?cntntsId=1033&amp;mi=10333" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.yna.co.kr/view/AKR20261215084400003?section=economy%2Freal-estate" target="_blank" rel="noopener noreferrer">근거 4</a></p></section><section><h2>세입자 있는 집, 실거주 유예 신청도 절반으로</h2><p>세입자가 거주하는 주택을 사면서 입주 시기를 늦춰 달라고 신청한 경우는 10월 199건에서 11월 96건으로 51.8% 감소했다. 전체 허가 신청에서 차지하는 비중도 5.1%에서 3.3%로 낮아졌다. 지난 5월 29일 유예 대상 확대 이후 월간 최저치다.</p><p>국토교통부는 지난 5월 세입자가 있는 주택 전반으로 유예 대상을 확대했다. 이어 9월에는 신청 기한을 2027년 12월 31일까지 연장하고, 기존 임대차 잔여기간에 더해 한 차례의 갱신계약도 최대 2년까지 인정하는 개정안을 발표했다. 당시 제시한 시행일은 10월 1일이다. 5월 12일부터 계속 무주택 상태를 유지한 매수자 요건과 입주 후 2년 거주 의무는 유지한다는 방침이었다.</p><p>매수자에게는 입주할 수 있는 시점과 자금 조달 일정이 중요하고, 세입자에게는 집주인이 바뀌어도 계약을 갱신해 살 수 있는지가 중요하다. 정부는 임차인의 주거 안정과 실수요자의 거래 여건 개선을 정책 취지로 들었다. 유예 신청 감소가 세입자 있는 매물의 감소 때문인지, 매수 여력 위축 때문인지 가리려면 대상 매물 수와 실제 유예 승인 실적이 더 필요하다.</p><p class="references"><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176&amp;srchCtgry=465" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://biz.heraldcorp.com/article/10969186" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.fnnews.com/news/202612150747113007" target="_blank" rel="noopener noreferrer">근거 3</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148964215" target="_blank" rel="noopener noreferrer">근거 4</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148972092&amp;pWise=main&amp;pWiseMain=A6" target="_blank" rel="noopener noreferrer">근거 5</a></p></section><section><h2>거래 위축 이어질까…다음 확인할 지표는 계약 성사율</h2><p>11월의 신청 감소가 지속적인 거래 위축으로 이어질지는 이후 허가와 계약 실적에 달려 있다. 서울시 집계상 지난해 10월 20일부터 올해 11월 말까지 누적 신청 6만6,283건 가운데 98.6%가 처리됐다. 다만 처리 건수만으로 허가를 받아 실제 매매계약까지 마친 비율은 알 수 없다.</p><p>12월 이후에도 신규 신청이 줄고 앞서 허가를 받은 주택의 계약 성사율까지 낮아진다면 거래 위축이 이어진다는 해석에 힘이 실린다. 반대로 신청이 회복되거나 강북권의 가격 상승이 이어지면 서울 전체 평균만으로 시장의 방향을 설명하기는 더욱 어려워진다. 권역별 신청과 계약을 같은 기준으로 추적하는 일이 다음 판단의 열쇠다.</p><p class="references"><a href="https://biz.heraldcorp.com/article/10969186" target="_blank" rel="noopener noreferrer">근거 1</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=461382" target="_blank" rel="noopener noreferrer">근거 2</a> · <a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176&amp;srchCtgry=465" target="_blank" rel="noopener noreferrer">근거 3</a></p></section>
+<p><a href="https://www.seoul.go.kr/news/news_report.do?nttNo=472176" target="_blank" rel="noopener noreferrer">출발 자료 원문</a></p>
+<h2>더 확인할 질문</h2><ol><li>서울시와 각 자치구는 11월 신규 신청 가운데 허가·불허·취하된 건수와 실제 매매계약으로 이어진 건수를 구분해 공개할 수 있는가?</li><li>서울시 신청가격 변동률은 단지와 면적, 층수 등 매달 달라지는 신청 주택의 구성을 어떻게 보정하는가?</li><li>강북권 신청가격 상승은 같은 단지·같은 면적의 가격 상승으로도 확인되는가? 강남권에서 매수 지역을 바꾼 가구는 얼마나 되는가?</li><li>국토교통부가 9월 발표한 실거주 유예 확대안은 최종 시행령에 어떻게 반영됐으며, 갱신계약을 근거로 유예를 승인받은 사례는 몇 건인가?</li><li>세입자가 있는 매물의 수와 매수자의 대출 승인 실적은 10월과 11월 사이 어떻게 달라졌는가?</li></ol>
+<p class="references">재사용 조건을 확인한 사진을 확보하지 못했습니다. 과거 신청 건수가 집계 시점에 따라 달라지고 신청가격과 매매가격지수의 조사 방식도 달라, 동일 기준의 전체 월별 자료를 확보하기 전까지 추이 그래프를 생략했다.</p>
+</main></body></html>
